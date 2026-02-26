@@ -1,0 +1,17 @@
+# Data files (Crucial: GitHub has a 100MB limit)
+*.csv
+*.zip
+*.xls*
+
+# Python environment & cache
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# macOS specific
+.DS_Store

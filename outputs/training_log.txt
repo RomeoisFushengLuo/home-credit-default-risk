@@ -1,0 +1,274 @@
+All datasets loaded successfully.
+--- application_train ---
+Number of rows and columns: (307511, 122)
+Variable names: ['SK_ID_CURR', 'TARGET', 'NAME_CONTRACT_TYPE', 'CODE_GENDER', 'FLAG_OWN_CAR', 'FLAG_OWN_REALTY', 'CNT_CHILDREN', 'AMT_INCOME_TOTAL', 'AMT_CREDIT', 'AMT_ANNUITY', 'AMT_GOODS_PRICE', 'NAME_TYPE_SUITE', 'NAME_INCOME_TYPE', 'NAME_EDUCATION_TYPE', 'NAME_FAMILY_STATUS', 'NAME_HOUSING_TYPE', 'REGION_POPULATION_RELATIVE', 'DAYS_BIRTH', 'DAYS_EMPLOYED', 'DAYS_REGISTRATION', 'DAYS_ID_PUBLISH', 'OWN_CAR_AGE', 'FLAG_MOBIL', 'FLAG_EMP_PHONE', 'FLAG_WORK_PHONE', 'FLAG_CONT_MOBILE', 'FLAG_PHONE', 'FLAG_EMAIL', 'OCCUPATION_TYPE', 'CNT_FAM_MEMBERS', 'REGION_RATING_CLIENT', 'REGION_RATING_CLIENT_W_CITY', 'WEEKDAY_APPR_PROCESS_START', 'HOUR_APPR_PROCESS_START', 'REG_REGION_NOT_LIVE_REGION', 'REG_REGION_NOT_WORK_REGION', 'LIVE_REGION_NOT_WORK_REGION', 'REG_CITY_NOT_LIVE_CITY', 'REG_CITY_NOT_WORK_CITY', 'LIVE_CITY_NOT_WORK_CITY', 'ORGANIZATION_TYPE', 'EXT_SOURCE_1', 'EXT_SOURCE_2', 'EXT_SOURCE_3', 'APARTMENTS_AVG', 'BASEMENTAREA_AVG', 'YEARS_BEGINEXPLUATATION_AVG', 'YEARS_BUILD_AVG', 'COMMONAREA_AVG', 'ELEVATORS_AVG', 'ENTRANCES_AVG', 'FLOORSMAX_AVG', 'FLOORSMIN_AVG', 'LANDAREA_AVG', 'LIVINGAPARTMENTS_AVG', 'LIVINGAREA_AVG', 'NONLIVINGAPARTMENTS_AVG', 'NONLIVINGAREA_AVG', 'APARTMENTS_MODE', 'BASEMENTAREA_MODE', 'YEARS_BEGINEXPLUATATION_MODE', 'YEARS_BUILD_MODE', 'COMMONAREA_MODE', 'ELEVATORS_MODE', 'ENTRANCES_MODE', 'FLOORSMAX_MODE', 'FLOORSMIN_MODE', 'LANDAREA_MODE', 'LIVINGAPARTMENTS_MODE', 'LIVINGAREA_MODE', 'NONLIVINGAPARTMENTS_MODE', 'NONLIVINGAREA_MODE', 'APARTMENTS_MEDI', 'BASEMENTAREA_MEDI', 'YEARS_BEGINEXPLUATATION_MEDI', 'YEARS_BUILD_MEDI', 'COMMONAREA_MEDI', 'ELEVATORS_MEDI', 'ENTRANCES_MEDI', 'FLOORSMAX_MEDI', 'FLOORSMIN_MEDI', 'LANDAREA_MEDI', 'LIVINGAPARTMENTS_MEDI', 'LIVINGAREA_MEDI', 'NONLIVINGAPARTMENTS_MEDI', 'NONLIVINGAREA_MEDI', 'FONDKAPREMONT_MODE', 'HOUSETYPE_MODE', 'TOTALAREA_MODE', 'WALLSMATERIAL_MODE', 'EMERGENCYSTATE_MODE', 'OBS_30_CNT_SOCIAL_CIRCLE', 'DEF_30_CNT_SOCIAL_CIRCLE', 'OBS_60_CNT_SOCIAL_CIRCLE', 'DEF_60_CNT_SOCIAL_CIRCLE', 'DAYS_LAST_PHONE_CHANGE', 'FLAG_DOCUMENT_2', 'FLAG_DOCUMENT_3', 'FLAG_DOCUMENT_4', 'FLAG_DOCUMENT_5', 'FLAG_DOCUMENT_6', 'FLAG_DOCUMENT_7', 'FLAG_DOCUMENT_8', 'FLAG_DOCUMENT_9', 'FLAG_DOCUMENT_10', 'FLAG_DOCUMENT_11', 'FLAG_DOCUMENT_12', 'FLAG_DOCUMENT_13', 'FLAG_DOCUMENT_14', 'FLAG_DOCUMENT_15', 'FLAG_DOCUMENT_16', 'FLAG_DOCUMENT_17', 'FLAG_DOCUMENT_18', 'FLAG_DOCUMENT_19', 'FLAG_DOCUMENT_20', 'FLAG_DOCUMENT_21', 'AMT_REQ_CREDIT_BUREAU_HOUR', 'AMT_REQ_CREDIT_BUREAU_DAY', 'AMT_REQ_CREDIT_BUREAU_WEEK', 'AMT_REQ_CREDIT_BUREAU_MON', 'AMT_REQ_CREDIT_BUREAU_QRT', 'AMT_REQ_CREDIT_BUREAU_YEAR']
+   SK_ID_CURR  TARGET  ... AMT_REQ_CREDIT_BUREAU_QRT AMT_REQ_CREDIT_BUREAU_YEAR
+0      100002       1  ...                       0.0                        1.0
+1      100003       0  ...                       0.0                        0.0
+2      100004       0  ...                       0.0                        0.0
+3      100006       0  ...                       NaN                        NaN
+4      100007       0  ...                       0.0                        0.0
+
+[5 rows x 122 columns]
+
+
+--- application_test ---
+Number of rows and columns: (48744, 121)
+Variable names: ['SK_ID_CURR', 'NAME_CONTRACT_TYPE', 'CODE_GENDER', 'FLAG_OWN_CAR', 'FLAG_OWN_REALTY', 'CNT_CHILDREN', 'AMT_INCOME_TOTAL', 'AMT_CREDIT', 'AMT_ANNUITY', 'AMT_GOODS_PRICE', 'NAME_TYPE_SUITE', 'NAME_INCOME_TYPE', 'NAME_EDUCATION_TYPE', 'NAME_FAMILY_STATUS', 'NAME_HOUSING_TYPE', 'REGION_POPULATION_RELATIVE', 'DAYS_BIRTH', 'DAYS_EMPLOYED', 'DAYS_REGISTRATION', 'DAYS_ID_PUBLISH', 'OWN_CAR_AGE', 'FLAG_MOBIL', 'FLAG_EMP_PHONE', 'FLAG_WORK_PHONE', 'FLAG_CONT_MOBILE', 'FLAG_PHONE', 'FLAG_EMAIL', 'OCCUPATION_TYPE', 'CNT_FAM_MEMBERS', 'REGION_RATING_CLIENT', 'REGION_RATING_CLIENT_W_CITY', 'WEEKDAY_APPR_PROCESS_START', 'HOUR_APPR_PROCESS_START', 'REG_REGION_NOT_LIVE_REGION', 'REG_REGION_NOT_WORK_REGION', 'LIVE_REGION_NOT_WORK_REGION', 'REG_CITY_NOT_LIVE_CITY', 'REG_CITY_NOT_WORK_CITY', 'LIVE_CITY_NOT_WORK_CITY', 'ORGANIZATION_TYPE', 'EXT_SOURCE_1', 'EXT_SOURCE_2', 'EXT_SOURCE_3', 'APARTMENTS_AVG', 'BASEMENTAREA_AVG', 'YEARS_BEGINEXPLUATATION_AVG', 'YEARS_BUILD_AVG', 'COMMONAREA_AVG', 'ELEVATORS_AVG', 'ENTRANCES_AVG', 'FLOORSMAX_AVG', 'FLOORSMIN_AVG', 'LANDAREA_AVG', 'LIVINGAPARTMENTS_AVG', 'LIVINGAREA_AVG', 'NONLIVINGAPARTMENTS_AVG', 'NONLIVINGAREA_AVG', 'APARTMENTS_MODE', 'BASEMENTAREA_MODE', 'YEARS_BEGINEXPLUATATION_MODE', 'YEARS_BUILD_MODE', 'COMMONAREA_MODE', 'ELEVATORS_MODE', 'ENTRANCES_MODE', 'FLOORSMAX_MODE', 'FLOORSMIN_MODE', 'LANDAREA_MODE', 'LIVINGAPARTMENTS_MODE', 'LIVINGAREA_MODE', 'NONLIVINGAPARTMENTS_MODE', 'NONLIVINGAREA_MODE', 'APARTMENTS_MEDI', 'BASEMENTAREA_MEDI', 'YEARS_BEGINEXPLUATATION_MEDI', 'YEARS_BUILD_MEDI', 'COMMONAREA_MEDI', 'ELEVATORS_MEDI', 'ENTRANCES_MEDI', 'FLOORSMAX_MEDI', 'FLOORSMIN_MEDI', 'LANDAREA_MEDI', 'LIVINGAPARTMENTS_MEDI', 'LIVINGAREA_MEDI', 'NONLIVINGAPARTMENTS_MEDI', 'NONLIVINGAREA_MEDI', 'FONDKAPREMONT_MODE', 'HOUSETYPE_MODE', 'TOTALAREA_MODE', 'WALLSMATERIAL_MODE', 'EMERGENCYSTATE_MODE', 'OBS_30_CNT_SOCIAL_CIRCLE', 'DEF_30_CNT_SOCIAL_CIRCLE', 'OBS_60_CNT_SOCIAL_CIRCLE', 'DEF_60_CNT_SOCIAL_CIRCLE', 'DAYS_LAST_PHONE_CHANGE', 'FLAG_DOCUMENT_2', 'FLAG_DOCUMENT_3', 'FLAG_DOCUMENT_4', 'FLAG_DOCUMENT_5', 'FLAG_DOCUMENT_6', 'FLAG_DOCUMENT_7', 'FLAG_DOCUMENT_8', 'FLAG_DOCUMENT_9', 'FLAG_DOCUMENT_10', 'FLAG_DOCUMENT_11', 'FLAG_DOCUMENT_12', 'FLAG_DOCUMENT_13', 'FLAG_DOCUMENT_14', 'FLAG_DOCUMENT_15', 'FLAG_DOCUMENT_16', 'FLAG_DOCUMENT_17', 'FLAG_DOCUMENT_18', 'FLAG_DOCUMENT_19', 'FLAG_DOCUMENT_20', 'FLAG_DOCUMENT_21', 'AMT_REQ_CREDIT_BUREAU_HOUR', 'AMT_REQ_CREDIT_BUREAU_DAY', 'AMT_REQ_CREDIT_BUREAU_WEEK', 'AMT_REQ_CREDIT_BUREAU_MON', 'AMT_REQ_CREDIT_BUREAU_QRT', 'AMT_REQ_CREDIT_BUREAU_YEAR']
+   SK_ID_CURR  ... AMT_REQ_CREDIT_BUREAU_YEAR
+0      100001  ...                        0.0
+1      100005  ...                        3.0
+2      100013  ...                        4.0
+3      100028  ...                        3.0
+4      100038  ...                        NaN
+
+[5 rows x 121 columns]
+
+
+--- previous_application ---
+Number of rows and columns: (1670214, 37)
+Variable names: ['SK_ID_PREV', 'SK_ID_CURR', 'NAME_CONTRACT_TYPE', 'AMT_ANNUITY', 'AMT_APPLICATION', 'AMT_CREDIT', 'AMT_DOWN_PAYMENT', 'AMT_GOODS_PRICE', 'WEEKDAY_APPR_PROCESS_START', 'HOUR_APPR_PROCESS_START', 'FLAG_LAST_APPL_PER_CONTRACT', 'NFLAG_LAST_APPL_IN_DAY', 'RATE_DOWN_PAYMENT', 'RATE_INTEREST_PRIMARY', 'RATE_INTEREST_PRIVILEGED', 'NAME_CASH_LOAN_PURPOSE', 'NAME_CONTRACT_STATUS', 'DAYS_DECISION', 'NAME_PAYMENT_TYPE', 'CODE_REJECT_REASON', 'NAME_TYPE_SUITE', 'NAME_CLIENT_TYPE', 'NAME_GOODS_CATEGORY', 'NAME_PORTFOLIO', 'NAME_PRODUCT_TYPE', 'CHANNEL_TYPE', 'SELLERPLACE_AREA', 'NAME_SELLER_INDUSTRY', 'CNT_PAYMENT', 'NAME_YIELD_GROUP', 'PRODUCT_COMBINATION', 'DAYS_FIRST_DRAWING', 'DAYS_FIRST_DUE', 'DAYS_LAST_DUE_1ST_VERSION', 'DAYS_LAST_DUE', 'DAYS_TERMINATION', 'NFLAG_INSURED_ON_APPROVAL']
+   SK_ID_PREV  SK_ID_CURR  ... DAYS_TERMINATION  NFLAG_INSURED_ON_APPROVAL
+0     2030495      271877  ...            -37.0                        0.0
+1     2802425      108129  ...         365243.0                        1.0
+2     2523466      122040  ...         365243.0                        1.0
+3     2819243      176158  ...           -177.0                        1.0
+4     1784265      202054  ...              NaN                        NaN
+
+[5 rows x 37 columns]
+
+
+--- bureau ---
+Number of rows and columns: (1716428, 17)
+Variable names: ['SK_ID_CURR', 'SK_ID_BUREAU', 'CREDIT_ACTIVE', 'CREDIT_CURRENCY', 'DAYS_CREDIT', 'CREDIT_DAY_OVERDUE', 'DAYS_CREDIT_ENDDATE', 'DAYS_ENDDATE_FACT', 'AMT_CREDIT_MAX_OVERDUE', 'CNT_CREDIT_PROLONG', 'AMT_CREDIT_SUM', 'AMT_CREDIT_SUM_DEBT', 'AMT_CREDIT_SUM_LIMIT', 'AMT_CREDIT_SUM_OVERDUE', 'CREDIT_TYPE', 'DAYS_CREDIT_UPDATE', 'AMT_ANNUITY']
+   SK_ID_CURR  SK_ID_BUREAU  ... DAYS_CREDIT_UPDATE AMT_ANNUITY
+0      215354       5714462  ...               -131         NaN
+1      215354       5714463  ...                -20         NaN
+2      215354       5714464  ...                -16         NaN
+3      215354       5714465  ...                -16         NaN
+4      215354       5714466  ...                -21         NaN
+
+[5 rows x 17 columns]
+
+
+--- bureau_balance ---
+Number of rows and columns: (27299925, 3)
+Variable names: ['SK_ID_BUREAU', 'MONTHS_BALANCE', 'STATUS']
+   SK_ID_BUREAU  MONTHS_BALANCE STATUS
+0       5715448               0      C
+1       5715448              -1      C
+2       5715448              -2      C
+3       5715448              -3      C
+4       5715448              -4      C
+
+
+--- pos_cash_balance ---
+Number of rows and columns: (10001358, 8)
+Variable names: ['SK_ID_PREV', 'SK_ID_CURR', 'MONTHS_BALANCE', 'CNT_INSTALMENT', 'CNT_INSTALMENT_FUTURE', 'NAME_CONTRACT_STATUS', 'SK_DPD', 'SK_DPD_DEF']
+   SK_ID_PREV  SK_ID_CURR  ...  SK_DPD  SK_DPD_DEF
+0     1803195      182943  ...       0           0
+1     1715348      367990  ...       0           0
+2     1784872      397406  ...       0           0
+3     1903291      269225  ...       0           0
+4     2341044      334279  ...       0           0
+
+[5 rows x 8 columns]
+
+
+--- installments_payments ---
+Number of rows and columns: (13605401, 8)
+Variable names: ['SK_ID_PREV', 'SK_ID_CURR', 'NUM_INSTALMENT_VERSION', 'NUM_INSTALMENT_NUMBER', 'DAYS_INSTALMENT', 'DAYS_ENTRY_PAYMENT', 'AMT_INSTALMENT', 'AMT_PAYMENT']
+   SK_ID_PREV  SK_ID_CURR  ...  AMT_INSTALMENT  AMT_PAYMENT
+0     1054186      161674  ...        6948.360     6948.360
+1     1330831      151639  ...        1716.525     1716.525
+2     2085231      193053  ...       25425.000    25425.000
+3     2452527      199697  ...       24350.130    24350.130
+4     2714724      167756  ...        2165.040     2160.585
+
+[5 rows x 8 columns]
+
+
+--- credit_card_balance ---
+Number of rows and columns: (3840312, 23)
+Variable names: ['SK_ID_PREV', 'SK_ID_CURR', 'MONTHS_BALANCE', 'AMT_BALANCE', 'AMT_CREDIT_LIMIT_ACTUAL', 'AMT_DRAWINGS_ATM_CURRENT', 'AMT_DRAWINGS_CURRENT', 'AMT_DRAWINGS_OTHER_CURRENT', 'AMT_DRAWINGS_POS_CURRENT', 'AMT_INST_MIN_REGULARITY', 'AMT_PAYMENT_CURRENT', 'AMT_PAYMENT_TOTAL_CURRENT', 'AMT_RECEIVABLE_PRINCIPAL', 'AMT_RECIVABLE', 'AMT_TOTAL_RECEIVABLE', 'CNT_DRAWINGS_ATM_CURRENT', 'CNT_DRAWINGS_CURRENT', 'CNT_DRAWINGS_OTHER_CURRENT', 'CNT_DRAWINGS_POS_CURRENT', 'CNT_INSTALMENT_MATURE_CUM', 'NAME_CONTRACT_STATUS', 'SK_DPD', 'SK_DPD_DEF']
+   SK_ID_PREV  SK_ID_CURR  ...  SK_DPD  SK_DPD_DEF
+0     2562384      378907  ...       0           0
+1     2582071      363914  ...       0           0
+2     1740877      371185  ...       0           0
+3     1389973      337855  ...       0           0
+4     1891521      126868  ...       0           0
+
+[5 rows x 23 columns]
+
+
+--- Missing value analysis for application_train ---
+                          Missing Count  Missing Percentage (%)
+COMMONAREA_MEDI                  214865               69.872297
+COMMONAREA_MODE                  214865               69.872297
+COMMONAREA_AVG                   214865               69.872297
+NONLIVINGAPARTMENTS_MODE         213514               69.432963
+NONLIVINGAPARTMENTS_MEDI         213514               69.432963
+...                                 ...                     ...
+EXT_SOURCE_2                        660                0.214626
+AMT_GOODS_PRICE                     278                0.090403
+AMT_ANNUITY                          12                0.003902
+CNT_FAM_MEMBERS                       2                0.000650
+DAYS_LAST_PHONE_CHANGE                1                0.000325
+
+[67 rows x 2 columns]
+
+
+Duplicates removed for application_train: 0 rows dropped.
+--- Missing value analysis for application_test ---
+                          Missing Count  Missing Percentage (%)
+COMMONAREA_AVG                    33495               68.716150
+COMMONAREA_MODE                   33495               68.716150
+COMMONAREA_MEDI                   33495               68.716150
+NONLIVINGAPARTMENTS_AVG           33347               68.412523
+NONLIVINGAPARTMENTS_MODE          33347               68.412523
+...                                 ...                     ...
+OBS_30_CNT_SOCIAL_CIRCLE             29                0.059495
+OBS_60_CNT_SOCIAL_CIRCLE             29                0.059495
+DEF_60_CNT_SOCIAL_CIRCLE             29                0.059495
+AMT_ANNUITY                          24                0.049237
+EXT_SOURCE_2                          8                0.016412
+
+[64 rows x 2 columns]
+
+
+Duplicates removed for application_test: 0 rows dropped.
+--- Missing value analysis for previous_application ---
+                           Missing Count  Missing Percentage (%)
+RATE_INTEREST_PRIVILEGED         1664263               99.643698
+RATE_INTEREST_PRIMARY            1664263               99.643698
+AMT_DOWN_PAYMENT                  895844               53.636480
+RATE_DOWN_PAYMENT                 895844               53.636480
+NAME_TYPE_SUITE                   820405               49.119754
+DAYS_LAST_DUE                     673065               40.298129
+DAYS_FIRST_DRAWING                673065               40.298129
+DAYS_FIRST_DUE                    673065               40.298129
+DAYS_TERMINATION                  673065               40.298129
+NFLAG_INSURED_ON_APPROVAL         673065               40.298129
+DAYS_LAST_DUE_1ST_VERSION         673065               40.298129
+AMT_GOODS_PRICE                   385515               23.081773
+AMT_ANNUITY                       372235               22.286665
+CNT_PAYMENT                       372230               22.286366
+PRODUCT_COMBINATION                  346                0.020716
+AMT_CREDIT                             1                0.000060
+
+
+Duplicates removed for previous_application: 0 rows dropped.
+--- Missing value analysis for bureau ---
+                        Missing Count  Missing Percentage (%)
+AMT_ANNUITY                   1226791               71.473490
+AMT_CREDIT_MAX_OVERDUE        1124488               65.513264
+DAYS_ENDDATE_FACT              633653               36.916958
+AMT_CREDIT_SUM_LIMIT           591780               34.477415
+AMT_CREDIT_SUM_DEBT            257669               15.011932
+DAYS_CREDIT_ENDDATE            105553                6.149573
+AMT_CREDIT_SUM                     13                0.000757
+
+
+Duplicates removed for bureau: 0 rows dropped.
+--- Missing value analysis for bureau_balance ---
+Empty DataFrame
+Columns: [Missing Count, Missing Percentage (%)]
+Index: []
+
+
+Duplicates removed for bureau_balance: 0 rows dropped.
+--- Missing value analysis for pos_cash_balance ---
+                       Missing Count  Missing Percentage (%)
+CNT_INSTALMENT_FUTURE          26087                0.260835
+CNT_INSTALMENT                 26071                0.260675
+
+
+Duplicates removed for pos_cash_balance: 0 rows dropped.
+--- Missing value analysis for installments_payments ---
+                    Missing Count  Missing Percentage (%)
+DAYS_ENTRY_PAYMENT           2905                0.021352
+AMT_PAYMENT                  2905                0.021352
+
+
+Duplicates removed for installments_payments: 0 rows dropped.
+--- Missing value analysis for credit_card_balance ---
+                            Missing Count  Missing Percentage (%)
+AMT_PAYMENT_CURRENT                767988               19.998063
+AMT_DRAWINGS_ATM_CURRENT           749816               19.524872
+AMT_DRAWINGS_OTHER_CURRENT         749816               19.524872
+AMT_DRAWINGS_POS_CURRENT           749816               19.524872
+CNT_DRAWINGS_ATM_CURRENT           749816               19.524872
+CNT_DRAWINGS_POS_CURRENT           749816               19.524872
+CNT_DRAWINGS_OTHER_CURRENT         749816               19.524872
+AMT_INST_MIN_REGULARITY            305236                7.948208
+CNT_INSTALMENT_MATURE_CUM          305236                7.948208
+
+
+Duplicates removed for credit_card_balance: 0 rows dropped.
+--- Checking for orphan foreign keys ---
+Number of orphan SK_ID_CURR in previous_application: 47800
+Number of orphan SK_ID_CURR in bureau: 42320
+Number of orphan SK_ID_CURR in pos_cash_balance: 47808
+Number of orphan SK_ID_CURR in installments_payments: 47944
+Number of orphan SK_ID_CURR in credit_card_balance: 16653
+Number of orphan SK_ID_PREV in pos_cash_balance: 37422
+Number of orphan SK_ID_PREV in installments_payments: 38847
+Number of orphan SK_ID_PREV in credit_card_balance: 11372
+Proposed: Keep orphans for now.
+Merged dataframes saved.
+Featured dataframes saved.
+Figure(1000x800)
+Total Progress:   0%|          | 0/4 [00:00<?, ?it/s]Optimizing LGBM:   0%|          | 0/4 [00:00<?, ?it/s]1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+1 warning generated.
+                                                      Optimizing LGBM:   0%|          | 0/4 [03:53<?, ?it/s]Optimizing LGBM:  25%|██▌       | 1/4 [03:53<11:41, 233.77s/it]Optimizing XGB:  25%|██▌       | 1/4 [03:53<11:41, 233.77s/it] /usr/local/lib/python3.12/dist-packages/xgboost/core.py:751: UserWarning: [19:46:52] WARNING: /__w/xgboost/xgboost/src/common/error_msg.cc:62: Falling back to prediction using DMatrix due to mismatched devices. This might lead to higher memory usage and slower performance. XGBoost is running on: cuda:0, while the input data is on: cpu.
+Potential solutions:
+- Use a data structure that matches the device ordinal in the booster.
+- Set the device for booster before call to inplace_predict.
+
+This warning will only be shown once.
+
+  return func(**kwargs)
+                                                              Optimizing XGB:  25%|██▌       | 1/4 [05:19<11:41, 233.77s/it]Optimizing XGB:  50%|█████     | 2/4 [05:19<04:53, 146.73s/it]Optimizing CatBoost:  50%|█████     | 2/4 [05:19<04:53, 146.73s/it]                                                                   Optimizing CatBoost:  50%|█████     | 2/4 [09:00<04:53, 146.73s/it]Optimizing CatBoost:  75%|███████▌  | 3/4 [09:01<03:00, 180.90s/it]Optimizing RF:  75%|███████▌  | 3/4 [09:01<03:00, 180.90s/it]                                                                   Optimizing RF:  75%|███████▌  | 3/4 [1:38:31<03:00, 180.90s/it]Optimizing RF: 100%|██████████| 4/4 [1:38:31<00:00, 2229.69s/it]Optimizing RF: 100%|██████████| 4/4 [1:38:31<00:00, 1477.91s/it]
+Starting RandomizedSearchCV for each model with Leakage Protection...
+Done LGBM! Best CV AUC: 0.7425 (Time: 233.58s)
+Done XGB! Best CV AUC: 0.7237 (Time: 85.67s)
+Done CatBoost! Best CV AUC: 0.7647 (Time: 221.36s)
+Done RF! Best CV AUC: 0.7176 (Time: 5370.34s)
+
+All models optimized.
+
+Building Final Ensemble (Soft Voting)...
+
+--- Final Ensemble Hold-out AUC: 0.7551 ---
+
